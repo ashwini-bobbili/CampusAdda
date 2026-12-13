@@ -1,4 +1,4 @@
-# CampusAdda 🎓
+#   FindYourThings 🎓
 
 A campus-based Lost and Found web application that helps students report lost or found items, search for belongings, and connect securely to recover them.
 
@@ -58,4 +58,4 @@ Currently in the planning and initial development stage.
 
 ---
 
-*CampusAdda – Helping campus belongings find their way home.*
+*FindYourThings– Helping campus belongings find their way home.*
